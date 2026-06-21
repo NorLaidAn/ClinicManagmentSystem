@@ -1,0 +1,10 @@
+﻿patient_phone,doctor_phone,appointment_time,medication_category,medication_name,dosage,frequency,duration_days,created_at,updated_at
++37060000001,+37060000021,2026-06-18 09:00,Cardiovascular,Aspirin,100 mg,Once daily,10,2026-06-18 10:20,2026-06-18 10:20
++37060000002,+37060000022,2026-06-18 10:30,Dermatology,Hydrocortisone cream,Apply thin layer,Twice daily,7,2026-06-18 11:40,2026-06-18 11:40
++37060000005,+37060000025,2026-06-19 11:00,Antipyretic,Paracetamol,500 mg,Three times daily,5,2026-06-19 11:50,2026-06-19 11:50
++37060000006,+37060000021,2026-06-20 14:00,Supplements,Vitamin D3,2000 IU,Once daily,30,2026-06-20 14:50,2026-06-20 14:50
++37060000007,+37060000022,2026-06-20 15:30,Antiallergy,Loratadine,10 mg,Once daily,14,2026-06-20 16:20,2026-06-20 16:20
++37060000008,+37060000023,2026-06-21 09:15,Painkillers,Ibuprofen,200 mg,Three times daily,5,2026-06-21 10:10,2026-06-21 10:10
++37060000009,+37060000024,2026-06-21 13:45,Painkillers,Naproxen,250 mg,Twice daily,7,2026-06-21 14:40,2026-06-21 14:40
++37060000001,+37060000023,2026-06-22 11:30,Neurology,Sumatriptan,50 mg,As needed,5,2026-06-22 12:30,2026-06-22 12:30
++37060000002,+37060000021,2026-06-23 16:00,Cardiovascular,Losartan,25 mg,Once daily,30,2026-06-23 16:55,2026-06-23 16:55

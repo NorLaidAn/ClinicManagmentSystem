@@ -1,0 +1,16 @@
+﻿phone,first_name,last_name,email,address,date_of_birth,gender,role
++37060000001,John,Smith,john.smith@gmail.com,Laisves 10 Vilnius,1990-01-15,M,PATIENT
++37060000002,Anna,Brown,anna.brown@gmail.com,Gedimino 5 Vilnius,1988-03-22,F,PATIENT
++37060000003,Sarah,Wilson,sarah.wilson@gmail.com,Parko 8 Kaunas,1995-11-30,F,PATIENT
++37060000004,David,Taylor,david.taylor@gmail.com,Tilto 3 Kaunas,1968-05-09,M,PATIENT
++37060000005,Emma,Davis,emma.davis@gmail.com,Saules 7 Klaipeda,2000-09-18,F,PATIENT
++37060000006,Olivia,Moore,olivia.moore@gmail.com,Upes 4 Kaunas,1993-06-25,F,PATIENT
++37060000007,Maria,Clark,maria.clark@gmail.com,Pylimo 12 Vilnius,1992-02-10,F,PATIENT
++37060000008,Daniel,Lewis,daniel.lewis@gmail.com,Misko 11 Klaipeda,1987-05-14,M,PATIENT
++37060000009,Sophia,Walker,sophia.walker@gmail.com,Neries 6 Vilnius,1999-08-20,F,PATIENT
++37060000010,James,Harris,james.harris@gmail.com,Taikos 30 Kaunas,1972-12-01,M,PATIENT
++37060000021,Michael,Johnson,michael.johnson@clinic.lt,Clinic Ave 1 Vilnius,1979-07-11,M,DOCTOR
++37060000022,Lisa,White,lisa.white@clinic.lt,Clinic Ave 2 Vilnius,1984-02-14,F,DOCTOR
++37060000023,Robert,Green,robert.green@clinic.lt,Clinic Ave 3 Vilnius,1975-12-03,M,DOCTOR
++37060000024,William,Anderson,william.anderson@clinic.lt,Clinic Ave 4 Vilnius,1982-04-19,M,DOCTOR
++37060000025,Henry,Thompson,henry.thompson@clinic.lt,Clinic Ave 5 Vilnius,1965-07-21,M,DOCTOR
